@@ -1,0 +1,10 @@
+{
+  "name": "@workspace/auth",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "@better-auth/drizzle-adapter": "^1.7.29",
+    "@workspace/db": "workspace:*",
+    "better-auth": "^1.7.29"
+  }
+}

@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:17
+    container_name: phye-test-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: phye-test
+    ports:
+      - "5433:5432"
+    volumes:
+      - phye-test-db-data:/var/lib/postgresql/data
+
+volumes:
+  phye-test-db-data:
